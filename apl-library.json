@@ -1,0 +1,20 @@
+{
+  "name": "psycopg2_pool",
+  "package": "psycopg2-pool",
+  "version": "1.0.0",
+  "title": "مكتبة psycopg2_pool — مكتبة psycopg2_pool للغة APL للغة APL",
+  "description": "مكتبة psycopg2_pool للغة APL. كلمات عربية للغة APL تلف حزمة psycopg2_pool.",
+  "entry": "psycopg2_pool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "psycopg2-pool"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "psycopg2_pool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-psycopg2_pool"
+}
